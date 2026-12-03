@@ -15,3 +15,9 @@ A collection of tools and utilities for developers and tech enthusiasts.
 ## [Split Cal](/split-cal/)
 
 ### Python tool to create recurring expenses in Splitwise
+
+# Support
+
+[Support us on Patreon!](https://patreon.com/Barett?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
+
+[![Patreon tile](/assets/img/patreon-barett.png)](https://patreon.com/Barett?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
